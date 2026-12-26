@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Flag Rush — Soporte / Support</title>
+  <meta name="description" content="Página oficial de soporte y ayuda para Retro Flag Rush (iOS y Android).">
+  <style>
+    :root {
+      --bg: #0b1427;
+      --surface: #12213f;
+      --surface-alt: #182b52;
+      --border: rgba(99, 188, 255, 0.25);
+      --gold: #f5c542;
+      --cyan: #63bcff;
+      --text: #eef5ff;
+      --muted: #b5c7e3;
+      --ok: #3ad17a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #183263 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.7rem;
+      letter-spacing: 0.03em;
+      color: var(--gold);
+    }
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn, .lang-btn {
+      display: inline-block;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover, .lang-btn:hover {
+      border-color: var(--cyan);
+      background: #1f3768;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #0b1427;
+      border-color: var(--gold);
+    }
+    .btn-primary:hover {
+      background: #ffd461;
+      border-color: #ffd461;
+      color: #0b1427;
+    }
+    .lang-btn.active {
+      background: var(--cyan);
+      color: #0b1427;
+      border-color: var(--cyan);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      color: var(--cyan);
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.03rem;
+      color: var(--gold);
+    }
+    p { margin: 0 0 12px; color: var(--text); }
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--cyan); }
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      margin-top: 12px;
+    }
+    .email {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1rem;
+      color: var(--gold);
+    }
+    .faq-item {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 14px;
+      margin-top: 14px;
+    }
+    .faq-item:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    footer a { margin: 0 10px; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="es"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
+    span[data-lang="es"], a[data-lang="es"] { display: inline; }
+    body.en span[data-lang="es"], body.en a[data-lang="es"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>RETRO FLAG RUSH</h1>
+        <p data-lang="es">Centro de Soporte Oficial · iOS y Android</p>
+        <p data-lang="en">Official Support Center · iOS &amp; Android</p>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="./privacy/" data-lang="es">Política de privacidad</a>
+        <a class="btn" href="./privacy/" data-lang="en">Privacy Policy</a>
+        <button class="lang-btn active" id="btn-es" type="button" onclick="setLang('es')">ES</button>
+        <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2 data-lang="es">Contacto y soporte técnico</h2>
+        <h2 data-lang="en">Contact &amp; Technical Support</h2>
+
+        <p data-lang="es">
+          ¿Tienes algún problema con <strong>Retro Flag Rush</strong>, tus compras integradas o deseas reportar un error?
+          Escríbenos directamente y te responderemos en un plazo estimado de 24 a 72 horas hábiles.
+        </p>
+        <p data-lang="en">
+          Having trouble with <strong>Retro Flag Rush</strong>, your in-app purchases, or want to report a bug?
+          Contact us directly and we will respond within 24–72 business hours.
+        </p>
+
+        <div class="contact-box">
+          <div>
+            <div style="font-size: 0.85rem; color: var(--muted);" data-lang="es">Correo oficial de soporte</div>
+            <div style="font-size: 0.85rem; color: var(--muted);" data-lang="en">Official support email</div>
+            <div class="email">retroflagrush@gmail.com</div>
+          </div>
+          <a class="btn btn-primary" href="mailto:retroflagrush@gmail.com?subject=Retro%20Flag%20Rush%20Support">
+            <span data-lang="es">Enviar correo</span>
+            <span data-lang="en">Send Email</span>
+          </a>
+        </div>
+
+        <h3 data-lang="es">Para ayudarte más rápido, incluye:</h3>
+        <h3 data-lang="en">To help us assist you faster, please include:</h3>
+        <ul data-lang="es">
+          <li>Dispositivo y versión del sistema operativo (por ejemplo, iPhone 15 / iOS 18 o iPad Air).</li>
+          <li>Versión del juego instalada.</li>
+          <li>Descripción breve del problema o captura de pantalla.</li>
+          <li>Si es sobre una compra, el recibo o número de pedido de App Store / Google Play (no envíes datos bancarios).</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Your device model and OS version (for example, iPhone 15 / iOS 18 or iPad Air).</li>
+          <li>Installed game version.</li>
+          <li>A brief description of the issue or a screenshot.</li>
+          <li>For purchase inquiries, your App Store / Google Play order receipt ID (never send payment card details).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 data-lang="es">Preguntas frecuentes (FAQ)</h2>
+        <h2 data-lang="en">Frequently Asked Questions (FAQ)</h2>
+
+        <div class="faq-item">
+          <h3 data-lang="es">¿Cómo restauro mi compra de Retro Flag Pro en un iPhone o iPad nuevo?</h3>
+          <h3 data-lang="en">How do I restore my Retro Flag Pro purchase on a new iPhone or iPad?</h3>
+          <p data-lang="es">
+            Asegúrate de haber iniciado sesión con el mismo Apple Account (Apple ID) con el que realizaste la compra.
+            Luego abre el juego y pulsa <strong>Restaurar compras</strong> en el menú de <strong>Opciones</strong> o dentro de la ventana de <strong>Retro Flag Pro</strong> en la tienda.
+          </p>
+          <p data-lang="en">
+            Make sure you are signed in with the same Apple Account (Apple ID) used for the original purchase.
+            Then open the game and tap <strong>Restore Purchases</strong> in the <strong>Options</strong> menu or inside the <strong>Retro Flag Pro</strong> offer window in the Shop.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3 data-lang="es">¿Cómo funcionan las compras integradas y los reembolsos?</h3>
+          <h3 data-lang="en">How do in-app purchases and refunds work?</h3>
+          <p data-lang="es">
+            Retro Flag Rush es gratuito e incluye compras opcionales (paquetes consumibles de Balones de Diamante, el Kit de Novato y el pase permanente Retro Flag Pro).
+            Todos los pagos son procesados directamente por Google Play o Apple App Store. Para solicitar un reembolso, visita
+            <a href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Google Play</a> (Android) o
+            <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> (iOS).
+          </p>
+          <p data-lang="en">
+            Retro Flag Rush is free to play and offers optional in-app purchases (consumable Diamond Football packs, the Rookie Kit, and the one-time Retro Flag Pro upgrade).
+            All payments are processed directly by Google Play or the Apple App Store. To request a refund, visit
+            <a href="https://support.google.com/googleplay/workflow/9813244" target="_blank" rel="noopener noreferrer">Google Play</a> (Android) or
+            <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> (iOS).
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3 data-lang="es">¿Los anuncios recompensados son obligatorios?</h3>
+          <h3 data-lang="en">Are rewarded ads mandatory?</h3>
+          <p data-lang="es">
+            No. El juego no muestra anuncios intersticiales forzados. Los anuncios recompensados son 100% opcionales (disponibles en la sección Banco de la tienda para obtener Balones de Oro diarios) y en iOS se sirven sin rastreo publicitario entre apps.
+          </p>
+          <p data-lang="en">
+            No. The game does not show forced interstitial ads. Rewarded ads are 100% optional (available in the Shop's Bank tab to earn daily Gold Footballs), and on iOS they are served without cross-app ad tracking.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3 data-lang="es">¿Dónde se guarda mi progreso del juego?</h3>
+          <h3 data-lang="en">Where is my game progress saved?</h3>
+          <p data-lang="es">
+            Tu progreso de campaña, jugadas personalizadas, monedas y cosméticos se guardan localmente en tu dispositivo. Si desinstalas la app, los datos locales pueden eliminarse, aunque tus compras permanentes (Retro Flag Pro) siempre pueden restaurarse con tu cuenta de tienda.
+          </p>
+          <p data-lang="en">
+            Your campaign progress, custom playbooks, currencies, and cosmetics are stored locally on your device. Uninstalling the app may remove local save data, though permanent purchases (Retro Flag Pro) can always be restored through your store account.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="margin-bottom: 8px;">
+        <a href="./privacy/">
+          <span data-lang="es">Política de privacidad</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+        ·
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">
+          <span data-lang="es">Términos de uso (Apple EULA)</span>
+          <span data-lang="en">Terms of Use (Apple EULA)</span>
+        </a>
+      </div>
+      <div>© 2026 Dilan Rubén Salcedo Rosado (DylnDev Studios) · Retro Flag Rush. <span data-lang="es">Todos los derechos reservados.</span><span data-lang="en">All rights reserved.</span></div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.body.classList.toggle('en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      document.getElementById('btn-es').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
