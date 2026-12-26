@@ -158,38 +158,33 @@
 
         <h2>1. Información que NO recopilamos directamente</h2>
         <p>
-          Retro Flag Rush no te obliga a crear una cuenta para jugar. Nosotros no recopilamos ni almacenamos
+          Puedes jugar sin vincular una Unity Player Account. Nosotros no recopilamos ni almacenamos
           tu dirección física, número de teléfono, lista de contactos, ubicación precisa (GPS), fotos, cámara ni micrófono.
         </p>
 
         <h2>2. Almacenamiento local, cuentas opcionales y guardado en la nube</h2>
-        <p>
-          Tu progreso del juego (campañas, marcadores, jugadas personalizadas, preferencias de audio/idioma, monedas virtuales y artículos desbloqueados)
-          se guarda localmente en tu dispositivo. Además, el juego utiliza <strong>Unity Gaming Services (Unity Authentication y Unity Cloud Save)</strong>
-          con inicio de sesión anónimo automático y la opción voluntaria de vincular tu <strong>Unity Player Account</strong> para respaldar y transferir
-          tu progreso entre dispositivos Android e iOS. Si vinculas tu cuenta o nos escribes voluntariamente al correo de soporte
-          (<code>retroflagrush@gmail.com</code>), el identificador de jugador y los datos de respaldo en la nube se usan únicamente para sincronizar tu partida
-          y atender tus solicitudes.
-        </p>
+        <p>Tu dispositivo guarda tu progreso, campañas, marcadores, jugadas personalizadas, preferencias de audio e idioma, monedas y artículos desbloqueados.</p>
+        <p>Al abrir el juego, Unity Authentication inicia una sesión anónima automáticamente si no hay una sesión activa. El identificador de jugador (<code>PlayerId</code>) permite asociar tu partida con su respaldo en <strong>Unity Cloud Save</strong>. Este respaldo incluye el progreso, las monedas, los cosméticos, un identificador técnico del dispositivo (<code>deviceId</code>) y los datos de compras descritos a continuación.</p>
+        <p>Puedes vincular una <strong>Unity Player Account</strong> para recuperar tu partida en otro dispositivo Android o iOS. Si la vinculas, el juego procesa tu identificador de cuenta de Unity (<code>UnityId</code>) y tu correo electrónico cuando está disponible. En <strong>Opciones → Cuenta en la nube</strong> verás ese correo o, si no está disponible, una versión abreviada de tu identificador de jugador.</p>
 
         <h2>3. Compras integradas (In-App Purchases)</h2>
         <p>
           Retro Flag Rush ofrece compras opcionales dentro de la aplicación (paquetes consumibles de Balones de Diamante, Kit de Novato y el pase permanente Retro Flag Pro).
           Todas las transacciones y datos de pago son procesados exclusivamente por <strong>Apple App Store (StoreKit)</strong> o <strong>Google Play Billing</strong>.
           No tenemos acceso a los datos de tu tarjeta ni a tu información financiera. Utilizamos el SDK oficial de <strong>Unity In-App Purchasing (Unity IAP)</strong>
-          para validar entregas, evitar acreditaciones duplicadas y permitir la restauración de compras permanentes; en iOS, el acceso al identificador publicitario (IDFA)
+          para validar entregas, evitar acreditaciones duplicadas y permitir la restauración de compras permanentes. En iOS, el acceso al identificador publicitario (IDFA)
           en Unity IAP está deshabilitado. En Android, el historial de compras puede recopilarse para las funciones de la app y para estadísticas.
         </p>
+        <p>Para sincronizar tus compras y evitar que recibas el mismo artículo dos veces, el respaldo en Unity Cloud Save incluye los identificadores de las transacciones ya acreditadas y, si corresponde, el recibo de Google Play de Retro Flag Pro. Estos registros no contienen el número de tu tarjeta.</p>
 
         <h2>4. Anuncios recompensados opcionales</h2>
-        <p>
-          El juego ofrece anuncios de video recompensados <strong>opcionales</strong> (activados únicamente cuando el usuario elige ver un anuncio para recibir una recompensa diaria en el juego)
-          mediante <strong>Unity LevelPlay (ironSource)</strong> y <strong>Unity Ads</strong>.
-        </p>
+        <p>Solo ves un anuncio si eliges reproducirlo para obtener una recompensa diaria. En Android, <strong>Unity LevelPlay (ironSource)</strong> y <strong>Unity Ads</strong> pueden empezar a procesar datos al iniciar el juego, incluso si no ves ningún anuncio.</p>
+        <p>Por defecto, el juego solicita anuncios <strong>no personalizados</strong> e indica a los proveedores que no vendan ni compartan tus datos con fines de publicidad dirigida y que limiten el uso del identificador del dispositivo.</p>
         <ul>
-          <li><strong>Android (Google Play):</strong> cuando la publicidad está habilitada, Unity LevelPlay y Unity Ads pueden procesar datos técnicos del dispositivo, dirección IP aproximada, eventos de interacción con anuncios y el identificador publicitario de Android (AAID) según la configuración del dispositivo para entregar y medir anuncios, confirmar recompensas y prevenir fraude. Puedes limitar o restablecer el identificador publicitario desde los ajustes de privacidad de Android.</li>
-          <li><strong>Sin rastreo entre apps en iOS:</strong> en iOS, Retro Flag Rush no solicita permiso de <em>App Tracking Transparency (ATT)</em>, no accede al IDFA para rastreo publicitario y configura los proveedores publicitarios para servir anuncios <strong>no personalizados / contextuales</strong> (opt-out de venta de datos y de identificadores publicitarios).</li>
-          <li><strong>Datos técnicos mínimos del SDK:</strong> para entregar anuncios, prevenir fraude, medir el rendimiento técnico y cumplir con la atribución privada de Apple (<em>SKAdNetwork</em>), los SDKs de Unity / LevelPlay pueden procesar datos técnicos del dispositivo (como modelo, versión de SO, idioma, dirección IP aproximada, eventos de interacción con el anuncio e identificadores técnicos).</li>
+          <li><strong>En Android</strong>, la aplicación incluye el permiso <code>AD_ID</code>. Según los ajustes del dispositivo, los proveedores pueden procesar el identificador publicitario de Android (AAID). Puedes limitar su uso en los ajustes de privacidad de Android.</li>
+          <li><strong>En iOS</strong>, el juego no solicita permiso de rastreo entre aplicaciones (ATT) ni usa el IDFA para rastreo publicitario. Los proveedores pueden medir la atribución de anuncios mediante SKAdNetwork de Apple.</li>
+          <li><strong>Datos técnicos y de publicidad.</strong> Unity LevelPlay y Unity Ads pueden procesar el modelo del dispositivo, la versión del sistema, el idioma, la dirección IP y la región aproximada derivada de ella, identificadores técnicos e interacciones con anuncios. Usan estos datos para mostrar y medir anuncios, confirmar recompensas y prevenir fraude.</li>
+          <li><strong>Diagnósticos.</strong> Estos servicios pueden procesar datos de rendimiento y registros de fallos para detectar errores y mejorar la estabilidad.</li>
         </ul>
 
         <h2>5. Proveedores de terceros</h2>
@@ -213,7 +208,7 @@
           desde el propio juego en <strong>Opciones → Cuenta en la nube → Eliminar cuenta</strong>, o enviando una solicitud en nuestra
           <a href="../delete-account/">página de eliminación de cuenta y datos</a> o escribiendo a
           <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>. Las solicitudes por correo se procesan en un plazo máximo de 30 días.
-          Los recibos de compras permanecen gestionados por Google Play o Apple App Store conforme a sus obligaciones legales.
+          Al eliminar el respaldo se borran también el identificador del dispositivo y los registros de compras que contiene. Google Play y Apple conservan sus propios registros de facturación conforme a sus obligaciones legales.
         </p>
 
         <h2>8. Cambios a esta política y contacto</h2>
@@ -240,37 +235,33 @@
 
         <h2>1. Information We Do NOT Directly Collect</h2>
         <p>
-          Retro Flag Rush does not require creating an account to play. We do not collect or store
+          You can play without linking a Unity Player Account. We do not collect or store
           your physical address, phone number, contacts, precise location (GPS), photos, camera, or microphone data.
         </p>
 
         <h2>2. Local Device Storage, Optional Accounts &amp; Cloud Save</h2>
-        <p>
-          Your game progress (campaigns, scores, custom playbooks, audio/language preferences, virtual currencies, and unlocked items)
-          is stored locally on your device. The game also uses <strong>Unity Gaming Services (Unity Authentication and Unity Cloud Save)</strong>
-          with automatic anonymous sign-in and optional <strong>Unity Player Account</strong> linking so you can back up and transfer your progress
-          across Android and iOS devices. If you link an account or voluntarily contact our support email (<code>retroflagrush@gmail.com</code>),
-          your player identifier and cloud save snapshot are used solely to sync your progress and respond to your inquiries.
-        </p>
+        <p>Your device stores your progress, campaigns, scores, custom plays, audio and language preferences, virtual currencies, and unlocked items.</p>
+        <p>When you open the game, Unity Authentication automatically signs you in anonymously if there is no active session. Your player ID (<code>PlayerId</code>) links your game to its backup in <strong>Unity Cloud Save</strong>. The backup includes progress, currencies, cosmetics, a technical device identifier (<code>deviceId</code>), and the purchase records described below.</p>
+        <p>You can link a <strong>Unity Player Account</strong> to recover your progress on another Android or iOS device. If you link it, the game processes your Unity account ID (<code>UnityId</code>) and your email address when available. <strong>Options → Cloud Account</strong> shows that email address or, if unavailable, a shortened version of your player ID.</p>
 
         <h2>3. In-App Purchases</h2>
         <p>
           Retro Flag Rush offers optional in-app purchases (consumable Diamond Football packs, the Rookie Kit, and the one-time Retro Flag Pro upgrade).
           All billing and payment information is processed exclusively by the <strong>Apple App Store (StoreKit)</strong> or <strong>Google Play Billing</strong>.
           We never see or store your payment card or financial details. We use the official <strong>Unity In-App Purchasing (Unity IAP)</strong> SDK
-          to deliver purchased items, prevent duplicate grants, and support restoring non-consumable purchases; on iOS, advertising identifier (IDFA)
+          to deliver purchased items, prevent duplicate grants, and support restoring non-consumable purchases. On iOS, advertising identifier (IDFA)
           access inside Unity IAP is disabled. On Android, purchase history may be collected for app functionality and analytics.
         </p>
+        <p>To sync your purchases and prevent duplicate credits, Unity Cloud Save backs up the transaction IDs of purchases already credited to your account and, if applicable, the Google Play receipt for Retro Flag Pro. These records do not include your payment card number.</p>
 
         <h2>4. Optional Rewarded Ads</h2>
-        <p>
-          The game provides <strong>optional</strong> rewarded video ads (shown only when you choose to watch an ad to receive an in-game daily reward)
-          powered by <strong>Unity LevelPlay (ironSource)</strong> and <strong>Unity Ads</strong>.
-        </p>
+        <p>You only see an ad if you choose to watch one for a daily reward. On Android, <strong>Unity LevelPlay (ironSource)</strong> and <strong>Unity Ads</strong> may begin processing data when the game starts, even if you never watch an ad.</p>
+        <p>By default, the game requests <strong>non-personalized ads</strong> and signals to providers that they should not sell or share your data for targeted advertising and should limit use of your device identifier.</p>
         <ul>
-          <li><strong>Android (Google Play):</strong> when ads are enabled, Unity LevelPlay and Unity Ads may process technical device information, approximate IP region, ad interaction events, and the Android Advertising ID (AAID) subject to your device settings to deliver and measure ads, confirm rewards, and prevent fraud. You can reset or limit personalized ads in your Android privacy settings.</li>
-          <li><strong>No cross-app tracking on iOS:</strong> on iOS, Retro Flag Rush does not display an <em>App Tracking Transparency (ATT)</em> prompt, does not access IDFA for ad tracking, and configures ad providers to serve <strong>non-personalized / contextual</strong> ads (with data-sale and device-ID opt-out enabled).</li>
-          <li><strong>Minimal SDK technical data:</strong> to deliver ads, prevent fraud, diagnose stability issues, and support Apple's privacy-preserving attribution (<em>SKAdNetwork</em>), Unity / LevelPlay SDKs may process limited technical device information (such as device model, OS version, language, approximate IP region, ad interaction events, and technical identifiers).</li>
+          <li><strong>On Android</strong>, the app includes the <code>AD_ID</code> permission. Depending on your device settings, providers may process your Android advertising ID (AAID). You can limit its use in your Android privacy settings.</li>
+          <li><strong>On iOS</strong>, the game does not request App Tracking Transparency (ATT) permission or use the IDFA for ad tracking. Providers may use Apple’s SKAdNetwork for ad attribution.</li>
+          <li><strong>Technical and advertising data.</strong> Unity LevelPlay and Unity Ads may process device model, operating system version, language, IP address and the approximate region inferred from it, technical identifiers, and ad interactions. They use this information to deliver and measure ads, confirm rewards, and prevent fraud.</li>
+          <li><strong>Diagnostics.</strong> These services may process performance data and crash logs to identify errors and improve stability.</li>
         </ul>
 
         <h2>5. Third-Party Services</h2>
@@ -294,7 +285,7 @@
           the app via <strong>Options → Cloud Account → Delete Account</strong>, or by following the steps on our
           <a href="../delete-account/">Account &amp; Data Deletion page</a> or emailing
           <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>. Email deletion requests are completed within 30 days.
-          Store purchase receipts remain managed by Google Play or the Apple App Store under their legal obligations.
+          Deleting your backup also removes the device identifier and purchase records it contains. Google Play and Apple keep their own billing records under their legal obligations.
         </p>
 
         <h2>8. Policy Updates &amp; Contact</h2>
