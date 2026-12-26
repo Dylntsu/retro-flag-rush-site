@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Flag Rush — Eliminación de cuenta y datos / Account &amp; Data Deletion</title>
+  <meta name="description" content="Instrucciones oficiales para solicitar la eliminación de cuenta y datos asociados de Retro Flag Rush (Dilan Rubén Salcedo Rosado / DylnDev Studios).">
+  <style>
+    :root {
+      --bg: #0b1427;
+      --surface: #12213f;
+      --surface-alt: #182b52;
+      --border: rgba(99, 188, 255, 0.25);
+      --gold: #f5c542;
+      --cyan: #63bcff;
+      --danger: #ff6b7a;
+      --text: #eef5ff;
+      --muted: #b5c7e3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #183263 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      letter-spacing: 0.03em;
+      color: var(--gold);
+    }
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn, .lang-btn {
+      display: inline-block;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+    }
+    .btn:hover, .lang-btn:hover {
+      border-color: var(--cyan);
+      background: #1f3768;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #0b1427;
+      border-color: var(--gold);
+    }
+    .btn-primary:hover {
+      background: #ffd461;
+      border-color: #ffd461;
+      color: #0b1427;
+    }
+    .lang-btn.active {
+      background: var(--cyan);
+      color: #0b1427;
+      border-color: var(--cyan);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+    }
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 1.15rem;
+      color: var(--cyan);
+    }
+    h2:first-of-type { margin-top: 8px; }
+    p { margin: 0 0 12px; color: var(--text); }
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 7px; }
+    a { color: var(--cyan); }
+    .meta {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 14px;
+    }
+    .action-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      margin: 14px 0 18px;
+    }
+    .email {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1rem;
+      color: var(--gold);
+    }
+    .notice {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(255, 107, 122, 0.1);
+      border: 1px solid rgba(255, 107, 122, 0.35);
+      color: var(--text);
+      font-size: 0.93rem;
+      margin: 14px 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    footer a { margin: 0 10px; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="es"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"] { display: inline; }
+    span[data-lang="es"], a[data-lang="es"] { display: inline; }
+    body.en span[data-lang="es"], body.en a[data-lang="es"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>RETRO FLAG RUSH</h1>
+        <p data-lang="es">Eliminación de cuenta y datos</p>
+        <p data-lang="en">Account &amp; Data Deletion</p>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="../" data-lang="es">Soporte</a>
+        <a class="btn" href="../" data-lang="en">Support</a>
+        <a class="btn" href="../privacy/" data-lang="es">Privacidad</a>
+        <a class="btn" href="../privacy/" data-lang="en">Privacy</a>
+        <button class="lang-btn active" id="btn-es" type="button" onclick="setLang('es')">ES</button>
+        <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- ESPAÑOL -->
+      <div data-lang="es">
+        <div class="meta">Aplicación: Retro Flag Rush · Desarrollador: Dilan Rubén Salcedo Rosado (DylnDev Studios)</div>
+
+        <p>
+          Esta página explica cómo eliminar tu cuenta de <strong>Retro Flag Rush</strong>
+          (Android: <code>com.Dylan.TochoTactics</code> · iOS: <code>com.dylandev.retroflagrush</code>),
+          desarrollado y publicado por <strong>Dilan Rubén Salcedo Rosado</strong> (DylnDev Studios),
+          junto con todos los datos asociados en la nube y en tu dispositivo.
+        </p>
+
+        <h2>Opción 1: Eliminación inmediata desde el juego (recomendada)</h2>
+        <p>Si aún tienes instalada la aplicación, puedes eliminar tu cuenta y todos tus datos de inmediato:</p>
+        <ol>
+          <li>Abre <strong>Retro Flag Rush</strong> en tu dispositivo Android o iOS.</li>
+          <li>Entra a <strong>Opciones</strong> desde el menú principal.</li>
+          <li>Abre la sección <strong>Cuenta en la nube</strong> (Unity Cloud Save / Unity Player Account).</li>
+          <li>Pulsa <strong>Eliminar cuenta</strong> y confirma la acción en el aviso de confirmación.</li>
+        </ol>
+        <p>
+          Este proceso borra de forma inmediata y permanente tus datos guardados en <strong>Unity Cloud Save</strong>,
+          tu perfil de jugador en <strong>Unity Authentication</strong> para Retro Flag Rush y tu progreso local en el dispositivo.
+        </p>
+
+        <h2>Opción 2: Solicitud de eliminación por correo (si ya desinstalaste el juego)</h2>
+        <p>
+          Si ya no tienes acceso a la aplicación instalada o prefieres solicitar la eliminación desde fuera del juego,
+          envíanos una solicitud por correo electrónico:
+        </p>
+
+        <div class="action-box">
+          <div>
+            <div style="font-size: 0.85rem; color: var(--muted);">Correo oficial para eliminación de cuenta y datos</div>
+            <div class="email">retroflagrush@gmail.com</div>
+          </div>
+          <a class="btn btn-primary" href="mailto:retroflagrush@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20-%20Retro%20Flag%20Rush&amp;body=Hola%2C%0A%0ASolicito%20la%20eliminaci%C3%B3n%20permanente%20de%20mi%20cuenta%20y%20datos%20asociados%20en%20Retro%20Flag%20Rush.%0A%0A-%20Plataforma%20(Android%20%2F%20iOS)%3A%20%0A-%20Player%20ID%20o%20correo%20vinculado%20a%20Unity%20Player%20Account%3A%20%0A-%20Solicito%20eliminar%20cuenta%20completa%20o%20solo%20datos%20espec%C3%ADficos%3A%20Cuenta%20completa%20y%20datos%20en%20la%20nube">
+            Solicitar eliminación por correo
+          </a>
+        </div>
+
+        <p>Para localizar y verificar tu cuenta más rápido, incluye en tu mensaje:</p>
+        <ul>
+          <li>El asunto: <code>Solicitud de eliminación de cuenta - Retro Flag Rush</code>.</li>
+          <li>Tu <strong>Player ID</strong> (visible en <em>Opciones → Cuenta en la nube</em>) y/o el <strong>correo electrónico</strong> vinculado a tu Unity Player Account.</li>
+          <li>La plataforma donde juegas (Android / Google Play o iOS / App Store).</li>
+        </ul>
+        <p>
+          Procesaremos tu solicitud y eliminaremos tus datos en un plazo máximo de <strong>30 días naturales</strong>
+          (habitualmente en 3 a 7 días hábiles) y te enviaremos un correo de confirmación al completar el borrado.
+        </p>
+
+        <h2>¿Qué datos se eliminan?</h2>
+        <ul>
+          <li><strong>Identificador y perfil de cuenta en el juego:</strong> tu registro de jugador en Unity Authentication y la vinculación con tu Unity Player Account para Retro Flag Rush.</li>
+          <li><strong>Progreso guardado en la nube (Unity Cloud Save):</strong> campañas, torneos, copas, rachas diarias, jugadas personalizadas, cosméticos desbloqueados y saldos de monedas virtuales (Balones de Oro y Balones de Diamante).</li>
+          <li><strong>Datos locales en el dispositivo:</strong> borrados al confirmar desde la app o al desinstalar la aplicación.</li>
+          <li><strong>Correspondencia de soporte:</strong> los correos previos enviados a <code>retroflagrush@gmail.com</code> si solicitas su eliminación.</li>
+        </ul>
+
+        <h2>¿Qué datos pueden conservarse y por cuánto tiempo?</h2>
+        <ul>
+          <li><strong>Registros de compras y facturación de las tiendas:</strong> los pagos dentro de la app son procesados exclusivamente por <strong>Google Play</strong> o <strong>Apple App Store</strong>. Dichas plataformas conservan recibos e historial de transacciones según sus propias políticas y obligaciones fiscales, legales o antifraude (nosotros no tenemos acceso a los datos de tu tarjeta ni controlamos el borrado del historial de facturación de Google o Apple).</li>
+          <li><strong>Registro temporal de la solicitud de borrado:</strong> el correo de solicitud se conserva únicamente el tiempo necesario para verificar, ejecutar y confirmar la eliminación (máximo 30 días tras completarla, salvo obligación legal).</li>
+        </ul>
+
+        <div class="notice">
+          <strong>Importante:</strong> la eliminación de cuenta y datos en la nube es permanente e irreversible.
+          Perderás tu progreso guardado y saldos virtuales consumibles. Las compras no consumibles procesadas por la tienda
+          (como <em>Retro Flag Pro</em>) siguen asociadas a tu cuenta de Google Play o Apple Account.
+        </div>
+
+        <h2>Eliminación parcial de datos (sin borrar la cuenta)</h2>
+        <p>
+          Si deseas eliminar únicamente ciertos datos (por ejemplo, mensajes enviados a soporte o tu respaldo en Unity Cloud Save)
+          sin cerrar tu cuenta, indícalo expresamente al escribir a
+          <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>.
+        </p>
+
+        <p>
+          Desarrollador / Responsable: <strong>Dilan Rubén Salcedo Rosado</strong> (DylnDev Studios)<br>
+          Aplicación: <strong>Retro Flag Rush</strong> (Android: <code>com.Dylan.TochoTactics</code> · iOS: <code>com.dylandev.retroflagrush</code>)<br>
+          Contacto: <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>
+        </p>
+      </div>
+
+      <!-- ENGLISH -->
+      <div data-lang="en">
+        <div class="meta">App: Retro Flag Rush · Developer: Dilan Rubén Salcedo Rosado (DylnDev Studios)</div>
+
+        <p>
+          This page explains how to delete your <strong>Retro Flag Rush</strong> account
+          (Android: <code>com.Dylan.TochoTactics</code> · iOS: <code>com.dylandev.retroflagrush</code>),
+          developed and published by <strong>Dilan Rubén Salcedo Rosado</strong> (DylnDev Studios),
+          along with all associated cloud and local game data.
+        </p>
+
+        <h2>Option 1: Immediate In-App Deletion (Recommended)</h2>
+        <p>If the app is still installed on your device, you can delete your account and all game data right away:</p>
+        <ol>
+          <li>Open <strong>Retro Flag Rush</strong> on your Android or iOS device.</li>
+          <li>Go to <strong>Options</strong> from the main menu.</li>
+          <li>Open the <strong>Cloud Account</strong> section (Unity Cloud Save / Unity Player Account).</li>
+          <li>Tap <strong>Delete Account</strong> and confirm the deletion prompt.</li>
+        </ol>
+        <p>
+          This immediately and permanently deletes your cloud save snapshot from <strong>Unity Cloud Save</strong>,
+          your <strong>Unity Authentication</strong> player profile for Retro Flag Rush, and your local save data on the device.
+        </p>
+
+        <h2>Option 2: Web / Email Deletion Request (If You Already Uninstalled the App)</h2>
+        <p>
+          If you no longer have the game installed or prefer to request deletion outside the app, please send us an email request:
+        </p>
+
+        <div class="action-box">
+          <div>
+            <div style="font-size: 0.85rem; color: var(--muted);">Official account &amp; data deletion email</div>
+            <div class="email">retroflagrush@gmail.com</div>
+          </div>
+          <a class="btn btn-primary" href="mailto:retroflagrush@gmail.com?subject=Account%20Deletion%20Request%20-%20Retro%20Flag%20Rush&amp;body=Hello%2C%0A%0AI%20request%20the%20permanent%20deletion%20of%20my%20Retro%20Flag%20Rush%20account%20and%20all%20associated%20data.%0A%0A-%20Platform%20(Android%20%2F%20iOS)%3A%20%0A-%20Player%20ID%20or%20linked%20Unity%20Player%20Account%20email%3A%20%0A-%20Scope%20(full%20account%20deletion%20or%20specific%20data)%3A%20Full%20account%20and%20cloud%20data">
+            Request Deletion via Email
+          </a>
+        </div>
+
+        <p>To help us locate and verify your account promptly, please include:</p>
+        <ul>
+          <li>Subject line: <code>Account Deletion Request - Retro Flag Rush</code>.</li>
+          <li>Your <strong>Player ID</strong> (visible in <em>Options → Cloud Account</em>) and/or the <strong>email address</strong> linked to your Unity Player Account.</li>
+          <li>Your platform (Android / Google Play or iOS / App Store).</li>
+        </ul>
+        <p>
+          We will verify and process your deletion request within a maximum of <strong>30 calendar days</strong>
+          (typically within 3–7 business days) and send you a confirmation email once completed.
+        </p>
+
+        <h2>What Data Is Deleted?</h2>
+        <ul>
+          <li><strong>In-game account profile &amp; identifiers:</strong> your Unity Authentication player record and Unity Player Account link for Retro Flag Rush.</li>
+          <li><strong>Cloud save data (Unity Cloud Save):</strong> campaign progress, tournaments, cups, daily streaks, custom playbooks, unlocked cosmetics, and virtual currency balances (Gold Footballs and Diamond Footballs).</li>
+          <li><strong>Local device save data:</strong> cleared immediately when deleting in-app or by uninstalling the game.</li>
+          <li><strong>Support correspondence:</strong> prior emails sent to <code>retroflagrush@gmail.com</code> upon request.</li>
+        </ul>
+
+        <h2>What Data May Be Retained &amp; Retention Period</h2>
+        <ul>
+          <li><strong>Store billing &amp; transaction records:</strong> in-app purchases are processed exclusively by <strong>Google Play</strong> or the <strong>Apple App Store</strong>. Those platforms retain purchase receipts and billing records under their own privacy policies and legal, tax, or fraud-prevention obligations (we do not store your payment card details and cannot delete Google/Apple store billing history).</li>
+          <li><strong>Deletion request confirmation log:</strong> your deletion request email is retained only as long as needed to verify, process, and confirm completion (up to 30 days after completion, unless required by law).</li>
+        </ul>
+
+        <div class="notice">
+          <strong>Important:</strong> deleting your account and cloud save data is permanent and cannot be undone.
+          Your saved progress and consumable virtual balances will be lost. Non-consumable store purchases (such as
+          <em>Retro Flag Pro</em>) remain associated with your Google Play or Apple Account.
+        </div>
+
+        <h2>Partial Data Deletion (Without Deleting Your Account)</h2>
+        <p>
+          If you want to delete only specific data (such as support emails or your Unity Cloud Save snapshot) without deleting
+          your account, please specify this in your email to <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>.
+        </p>
+
+        <p>
+          Developer / Data Controller: <strong>Dilan Rubén Salcedo Rosado</strong> (DylnDev Studios)<br>
+          Application: <strong>Retro Flag Rush</strong> (Android: <code>com.Dylan.TochoTactics</code> · iOS: <code>com.dylandev.retroflagrush</code>)<br>
+          Contact: <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <div style="margin-bottom: 8px;">
+        <a href="../">
+          <span data-lang="es">Centro de soporte</span>
+          <span data-lang="en">Support Center</span>
+        </a>
+        ·
+        <a href="../privacy/">
+          <span data-lang="es">Política de privacidad</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+        ·
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">
+          <span data-lang="es">Términos de uso (Apple EULA)</span>
+          <span data-lang="en">Terms of Use (Apple EULA)</span>
+        </a>
+      </div>
+      <div>© 2026 Dilan Rubén Salcedo Rosado (DylnDev Studios) · Retro Flag Rush. <span data-lang="es">Todos los derechos reservados.</span><span data-lang="en">All rights reserved.</span></div>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.body.classList.toggle('en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'es';
+      document.getElementById('btn-es').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>

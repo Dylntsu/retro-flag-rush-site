@@ -138,6 +138,8 @@
       <div class="nav-actions">
         <a class="btn" href="../" data-lang="es">Soporte</a>
         <a class="btn" href="../" data-lang="en">Support</a>
+        <a class="btn" href="../delete-account/" data-lang="es">Eliminar cuenta</a>
+        <a class="btn" href="../delete-account/" data-lang="en">Delete Account</a>
         <button class="lang-btn active" id="btn-es" type="button" onclick="setLang('es')">ES</button>
         <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">EN</button>
       </div>
@@ -156,15 +158,18 @@
 
         <h2>1. Información que NO recopilamos directamente</h2>
         <p>
-          Retro Flag Rush no requiere crear cuentas ni iniciar sesión en servidores propios. Nosotros no recopilamos ni almacenamos
-          directamente tu nombre, dirección física, número de teléfono, lista de contactos, ubicación precisa (GPS), fotos, cámara ni micrófono.
+          Retro Flag Rush no te obliga a crear una cuenta para jugar. Nosotros no recopilamos ni almacenamos
+          tu dirección física, número de teléfono, lista de contactos, ubicación precisa (GPS), fotos, cámara ni micrófono.
         </p>
 
-        <h2>2. Almacenamiento local en tu dispositivo</h2>
+        <h2>2. Almacenamiento local, cuentas opcionales y guardado en la nube</h2>
         <p>
           Tu progreso del juego (campañas, marcadores, jugadas personalizadas, preferencias de audio/idioma, monedas virtuales y artículos desbloqueados)
-          se guarda localmente en el almacenamiento interno de tu dispositivo. Si nos escribes voluntariamente al correo de soporte
-          (<code>retroflagrush@gmail.com</code>), usaremos tu correo únicamente para responder a tu consulta.
+          se guarda localmente en tu dispositivo. Además, el juego utiliza <strong>Unity Gaming Services (Unity Authentication y Unity Cloud Save)</strong>
+          con inicio de sesión anónimo automático y la opción voluntaria de vincular tu <strong>Unity Player Account</strong> para respaldar y transferir
+          tu progreso entre dispositivos Android e iOS. Si vinculas tu cuenta o nos escribes voluntariamente al correo de soporte
+          (<code>retroflagrush@gmail.com</code>), el identificador de jugador y los datos de respaldo en la nube se usan únicamente para sincronizar tu partida
+          y atender tus solicitudes.
         </p>
 
         <h2>3. Compras integradas (In-App Purchases)</h2>
@@ -191,7 +196,7 @@
         <p>Los servicios integrados en el juego cuentan con sus propias políticas de privacidad:</p>
         <ul>
           <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a> (App Store / StoreKit / SKAdNetwork)</li>
-          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player &amp; App User Privacy Policy</a> (Unity Engine, Unity IAP, Unity Ads y Unity LevelPlay / ironSource)</li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player &amp; App User Privacy Policy</a> (Unity Engine, Unity Authentication, Unity Player Accounts, Unity Cloud Save, Unity IAP, Unity Ads y Unity LevelPlay / ironSource)</li>
           <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> (únicamente en la versión de Android / Google Play)</li>
         </ul>
 
@@ -202,11 +207,13 @@
           contáctanos para eliminarla de inmediato.
         </p>
 
-        <h2>7. Retención, eliminación de datos y tus derechos</h2>
+        <h2>7. Retención, eliminación de cuenta y datos, y tus derechos</h2>
         <p>
-          Como el progreso del juego se guarda de forma local en tu dispositivo, puedes eliminar todos tus datos locales en cualquier momento desinstalando la aplicación.
-          Si te comunicaste por correo con soporte y deseas que eliminemos tu historial de mensajes, escribe a
-          <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>.
+          Puedes eliminar permanentemente tu cuenta de juego, tu respaldo en <strong>Unity Cloud Save</strong> y tus datos locales en cualquier momento
+          desde el propio juego en <strong>Opciones → Cuenta en la nube → Eliminar cuenta</strong>, o enviando una solicitud en nuestra
+          <a href="../delete-account/">página de eliminación de cuenta y datos</a> o escribiendo a
+          <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>. Las solicitudes por correo se procesan en un plazo máximo de 30 días.
+          Los recibos de compras permanecen gestionados por Google Play o Apple App Store conforme a sus obligaciones legales.
         </p>
 
         <h2>8. Cambios a esta política y contacto</h2>
@@ -233,15 +240,17 @@
 
         <h2>1. Information We Do NOT Directly Collect</h2>
         <p>
-          Retro Flag Rush does not require account registration or sign-in on our own servers. We do not directly collect or store
-          your name, physical address, phone number, contacts, precise location (GPS), photos, camera, or microphone data.
+          Retro Flag Rush does not require creating an account to play. We do not collect or store
+          your physical address, phone number, contacts, precise location (GPS), photos, camera, or microphone data.
         </p>
 
-        <h2>2. Local Device Storage</h2>
+        <h2>2. Local Device Storage, Optional Accounts &amp; Cloud Save</h2>
         <p>
           Your game progress (campaigns, scores, custom playbooks, audio/language preferences, virtual currencies, and unlocked items)
-          is stored locally on your device. If you voluntarily contact our support email (<code>retroflagrush@gmail.com</code>),
-          we will use your email address solely to respond to your inquiry.
+          is stored locally on your device. The game also uses <strong>Unity Gaming Services (Unity Authentication and Unity Cloud Save)</strong>
+          with automatic anonymous sign-in and optional <strong>Unity Player Account</strong> linking so you can back up and transfer your progress
+          across Android and iOS devices. If you link an account or voluntarily contact our support email (<code>retroflagrush@gmail.com</code>),
+          your player identifier and cloud save snapshot are used solely to sync your progress and respond to your inquiries.
         </p>
 
         <h2>3. In-App Purchases</h2>
@@ -268,7 +277,7 @@
         <p>Integrated platform and SDK services operate under their respective privacy policies:</p>
         <ul>
           <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a> (App Store / StoreKit / SKAdNetwork)</li>
-          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player &amp; App User Privacy Policy</a> (Unity Engine, Unity IAP, Unity Ads, and Unity LevelPlay / ironSource)</li>
+          <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player &amp; App User Privacy Policy</a> (Unity Engine, Unity Authentication, Unity Player Accounts, Unity Cloud Save, Unity IAP, Unity Ads, and Unity LevelPlay / ironSource)</li>
           <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> (Android / Google Play version only)</li>
         </ul>
 
@@ -279,11 +288,13 @@
           please contact us so we can delete it promptly.
         </p>
 
-        <h2>7. Data Retention, Deletion &amp; Your Rights</h2>
+        <h2>7. Data Retention, Account &amp; Data Deletion, and Your Rights</h2>
         <p>
-          Because game progress is stored locally on your device, you can delete all local game data at any time by uninstalling the app.
-          If you have emailed support and would like your correspondence deleted, please write to
-          <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>.
+          You can permanently delete your game account, <strong>Unity Cloud Save</strong> data, and local progress at any time directly inside
+          the app via <strong>Options → Cloud Account → Delete Account</strong>, or by following the steps on our
+          <a href="../delete-account/">Account &amp; Data Deletion page</a> or emailing
+          <a href="mailto:retroflagrush@gmail.com">retroflagrush@gmail.com</a>. Email deletion requests are completed within 30 days.
+          Store purchase receipts remain managed by Google Play or the Apple App Store under their legal obligations.
         </p>
 
         <h2>8. Policy Updates &amp; Contact</h2>
@@ -304,6 +315,11 @@
         <a href="../">
           <span data-lang="es">Centro de soporte</span>
           <span data-lang="en">Support Center</span>
+        </a>
+        ·
+        <a href="../delete-account/">
+          <span data-lang="es">Eliminar cuenta y datos</span>
+          <span data-lang="en">Delete Account &amp; Data</span>
         </a>
         ·
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">
